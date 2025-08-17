@@ -1,4 +1,5 @@
 ## mcp-difyworkflow-server
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/gotoolkits/mcp-difyworkflow-server)](https://archestra.ai/mcp-catalog/gotoolkits__mcp-difyworkflow-server)
 
 mcp-difyworkflow-server is an mcp server Tools application that implements the query and invocation of Dify workflows, supporting the on-demand operation of multiple custom Dify workflows.
 
